@@ -9,6 +9,17 @@ Inspired by the powerful [Bitcoin network](http://www.bitcoinwatch.com/), Crowdw
 * Prof. [Albert Y. Zomaya](http://sydney.edu.au/engineering/it/~zomaya/)  (Project Advisor)
 * Zhongli Dong 
 
+# Motivations
+
+We declared the Bitcoin network is the first Exascale computer system and has the following 3 characteristics.
+* Exascale
+A Exascale computing system should have capable of at least one ExaFLOPS computing power. The top supercomputer Tianhe 2 (0.03386 ExaFLOPS) still has almost 30 times gaps.  But the computing power of bitcoin network has reached 16296exaFLOPS, so it can be the first Exascale computing system.
+* Energy-Efficiency
+The Bitcoin mining profitability are depending on the energy cost, the computing device cost and the price of Bitcoin. The miner has incentive to seek innovative ways to reduce energy to maximise their mining profits. 
+* Elastic
+We observed the Bitcoin price also can influence the total computing power of Bitcoin network. When the Bitcoin price is going up, more miners join the network then the network has more computing power. 
+
+
 
 # Quickstart Guide
 TODO
