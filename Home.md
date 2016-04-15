@@ -19,7 +19,10 @@ The Bitcoin mining profitability are depending on the energy cost, the computing
 ## Elastic
 We observed the Bitcoin price also can influence the total computing power of Bitcoin network. When the Bitcoin price is going up, more miners join the network then the network has more computing power. 
 
+# Project Planning
 
+## Stage one
+TODO
 
 # Quickstart Guide
 TODO
