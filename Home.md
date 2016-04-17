@@ -7,7 +7,7 @@ Inspired by the powerful [Bitcoin network](http://www.bitcoinwatch.com/), Crowdw
 # Team
 * Dr. [Young Choon Lee](http://comp.mq.edu.au/~yclee/) (Team Leader)
 * Prof. [Albert Y. Zomaya](http://sydney.edu.au/engineering/it/~zomaya/)  (Project Advisor)
-* Zhongli Dong 
+* [Zhongli Dong](http://sydney.edu.au/engineering/it/~zdong/) 
 
 # Motivations
 
