@@ -1,5 +1,5 @@
 # Crowdware
-Inspired by Bitcoin network, the target of Crowdware project is to build an Energy-Efficiency Elastic Exascale Computing System (EEECS) based on public computing resource.
+The target of Crowdware project is to build an Energy-Efficiency Elastic Exascale Computing System (EEECS) based on public computing resource.
 
 # Overview
 Inspired by the powerful [Bitcoin network](http://www.bitcoinwatch.com/), Crowdware is trying to attract participants with its realistic incentive mechanism to contribute their computing resources to construct a public computing resource powered Exascale computing system.
