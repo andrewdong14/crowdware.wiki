@@ -22,7 +22,7 @@ We observed the Bitcoin price also can influence the total computing power of Bi
 # Project Planning
 
 ## Stage one
-TODO
+We have implemented the first version of Crowdware with a centralised-schedule controller.
 
 # Quickstart Guide
 TODO
