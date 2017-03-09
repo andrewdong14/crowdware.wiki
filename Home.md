@@ -30,9 +30,12 @@ TODO
 # Related Projects
 
 ## Berkeley Open Infrastructure for Network Computing(BOINC)
-BOINC is an open-source software platform for computing using volunteered resources.
+[BOINC](https://boinc.berkeley.edu/) is an open-source software platform for computing using volunteered resources.
 ## Gridcoin:
-Grid coin was the first block chain protocol that delivered a working algorithm that equally rewards and cryptographically proves solving BOINC (Berkeley Open Infrastructure for Network Computing) hosted work, which can be virtually any kind of distributed computing process (GPU/CPU/Sensor/Etc).
-
+[Gridcoin](http://www.gridcoin.us/) was the first block chain protocol that delivered a working algorithm that equally rewards and cryptographically proves solving BOINC (Berkeley Open Infrastructure for Network Computing) hosted work, which can be virtually any kind of distributed computing process (GPU/CPU/Sensor/Etc).
+## Folding@home
+[Folding@home](https://folding.stanford.edu/) (FAH or F@h) is a distributed computing project for disease research that simulates protein folding, computational drug design, and other types of molecular dynamics.
+## Curecoin
+[Curecoin](https://www.curecoin.net/) is a CryptoCurrency based around Folding@Home.
 # Publications
 * Zhongli Dong, Young Choon Lee, and Albert Y. Zomaya. “Crowdware: A Framework for GPU-based Public-Resource Computing with Energy-Aware Incentive Mechanism”, 7th IEEE International Conference on Cloud Computing Technology and Science, 2015
