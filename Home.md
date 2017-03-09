@@ -36,6 +36,7 @@ TODO
 ## Folding@home
 [Folding@home](https://folding.stanford.edu/) (FAH or F@h) is a distributed computing project for disease research that simulates protein folding, computational drug design, and other types of molecular dynamics.
 ## Curecoin
-[Curecoin](https://www.curecoin.net/) is a CryptoCurrency based around Folding@Home.
+[Curecoin](https://www.curecoin.net/) is a CryptoCurrency based around Folding@Home. CureCoin allows owners of both ASIC and GPU/CPU hardware to earn. CureCoin puts ASICs to work at what they are good at--securing a blockchain, while it puts GPUs and CPUs to work with work items that can only be done on them--protein folding.
+
 # Publications
 * Zhongli Dong, Young Choon Lee, and Albert Y. Zomaya. “Crowdware: A Framework for GPU-based Public-Resource Computing with Energy-Aware Incentive Mechanism”, 7th IEEE International Conference on Cloud Computing Technology and Science, 2015
