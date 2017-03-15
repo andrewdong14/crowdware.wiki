@@ -24,6 +24,9 @@ We observed the Bitcoin price also can influence the total computing power of Bi
 ## Stage one
 We have implemented the first version of Crowdware with a centralised-schedule controller.
 
+## Stage two
+We like to use a decentralised the schedule controller by leveraging blockchain consensus protocol. 
+
 # Quickstart Guide
 Please follow the [README.md](https://github.com/andrewdong14/crowdware/blob/master/README.md).
 
